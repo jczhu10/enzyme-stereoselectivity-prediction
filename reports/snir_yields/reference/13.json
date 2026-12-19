@@ -1,0 +1,37 @@
+{
+  "number": 13,
+  "feature": "geometry",
+  "head": "RF",
+  "setting": "feat50_leaf2",
+  "status": "evaluated",
+  "mse": {
+    "Y_A": 382.17329046594404,
+    "Y_B": 9.687406227389728,
+    "Y_C_plus_D": 0.055401797630397875
+  },
+  "mean_mse": 130.63869949698804,
+  "ranks": [
+    5,
+    2,
+    5,
+    3
+  ],
+  "pools": [
+    94,
+    89,
+    89,
+    54
+  ],
+  "scored": [
+    94,
+    89,
+    89,
+    54
+  ],
+  "selection": {
+    "top15": 4,
+    "top10": 4,
+    "top5": 4,
+    "oof": {}
+  }
+}
